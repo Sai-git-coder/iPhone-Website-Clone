@@ -1,0 +1,2177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone - Apple(IN)</title>
+    <link rel="icon" href="./assets/apple.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+
+    main {
+        height: 300vh;
+        width: 98vw;
+        /* border: 1px solid; */
+    }
+
+    nav {
+        height: 8vh;
+        width: 100%;
+        /* border: 1px solid; */
+        font-family: "Lato", sans-serif;
+        font-size: 14px;
+        background-color: #FAFAFC;
+        position: relative;
+    }
+
+    .font1 {
+        font-size: 20px;
+    }
+
+    .ul1 {
+        height: inherit;
+        /* inherits the parent nav height */
+        width: 73%;
+        /* border: 2px solid; */
+        margin: 0px auto;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        list-style: none;
+    }
+
+    #article1 {
+        /* border: 2px solid; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #F5F5F7;
+        height: 30px;
+    }
+
+    .drop1 {
+        height: 380px;
+        width: 100%;
+        /* border: 1px solid; */
+        background-color: bisque;
+        position: absolute;
+        top: 100%;
+        left: 0px;
+        display: none;
+        z-index: 2;
+
+    }
+
+    .font2 {
+        height: inherit;
+        display: flex;
+        align-items: center;
+    }
+
+    .ul1 .font2:hover section {
+        display: block;
+        background-color: #FAFAFC;
+    }
+
+    .dropdownlist1 {
+        width: 30%;
+        /* height: 200px; */
+        /* border: 2px solid; */
+        margin-left: 100px;
+        margin-top: 30px;
+        gap: 10px;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    #list1 {
+        width: 400px;
+        /* border: 2px solid; */
+        margin-top: 150px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* this is for the iphone text */
+    #article2 {
+        /* border: 2px solid; */
+        height: 80px;
+        width: 80%;
+        font-family: "Lato", sans-serif;
+        position: relative;
+        top: 40px;
+        left: 120px;
+        background-color: #FFFFFF;
+    }
+
+    .parentheader {
+        height: 40vh;
+        width: 100%;
+        /* border: 2px solid black; */
+        margin-top: 30px;
+    }
+
+    .imageparent .ul2 {
+        /* border: 2px solid; */
+        margin-right: 20px;
+        height: 90%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        list-style: none;
+        gap: 20px;
+    }
+
+    .parent-item {
+        /* border: 2px solid; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        margin-right: 25px;
+        margin-top: 40px;
+        padding-top: 20px;
+    }
+
+    /* Explore the line up */
+    .phone-explore-parent-aside {
+        /* border: 2px solid; */
+        padding-top: 100px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 48%;
+        width: 100%;
+        background-color: #F5F5F7;
+    }
+
+    .head1 {
+        position: absolute;
+        padding-top: 10px;
+        /* border: 2px solid; */
+        height: 100px;
+        width: 90%;
+        font-family: "Lato", sans-serif;
+        padding-right: 20px;
+        top: 60px;
+        left: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .phone-explore-parent {
+        /* border: 2px solid; */
+        width: 90%;
+        height: 700px;
+        position: absolute;
+        margin-top: 50px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        white-space: nowrap;
+        overflow-x: scroll;
+        scrollbar-width: none;
+        margin-left: 40px;
+    }
+
+    .phone-explore {
+        /* border: 2px solid; */
+        width: 360px;
+        height: 700px;
+        margin-bottom: 2px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .button-explore {
+        /* border: 2px solid; */
+        width: 270px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        line-height: 60px;
+        margin-left: 20px;
+    }
+
+    /* Take a closer look */
+    .drop2 {
+        /* border: 2px solid; */
+        height: 700px;
+        width: 100%;
+        background-color: #F5F5F7;
+        position: relative;
+    }
+
+    .head2 {
+        /* border: 2px solid; */
+        display: flex;
+        align-items: center;
+        font-family: "Lato", sans-serif;
+        padding-top: 25px;
+        margin-left: 110px;
+        height: 100px;
+        width: 70%;
+    }
+
+    .closer-aside {
+        /* border: 2px solid; */
+        width: 85%;
+        height: 455px;
+        margin-top: 40px;
+        margin-left: 100px;
+        border-radius: 35px;
+        position: absolute;
+    }
+
+    .closer-look-drop2 {
+        width: 400px;
+        height: 185px;
+        font-family: "Lato", sans-serif;
+        /* border: 2px solid; */
+        flex-direction: column;
+        position: absolute;
+        margin-left: 170px;
+        margin-top: 160px;
+    }
+
+    /* Why apple is the best place to buy iPhone */
+    .drop3 {
+        /* border: 2px solid; */
+        height: 42%;
+        width: 100%;
+        background-color: #F5F5F7;
+        position: relative;
+    }
+
+    .head3 {
+        /* border: 2px solid; */
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        font-family: "Lato", sans-serif;
+        margin-top: 40px;
+        margin-left: 100px;
+        height: 140px;
+        width: 86%;
+    }
+
+    .iPhone-parent-best {
+        /* border: 2px solid; */
+        width: 95%;
+        height: 550px;
+        margin-top: 30px;
+        margin-left: 30px;
+        white-space: nowrap;
+        overflow-x: scroll;
+        scrollbar-width: none;
+        position: absolute;
+    }
+
+    .iPhone-child-best {
+        /* border: 2px solid; */
+        width: 360px;
+        height: 520px;
+        margin-left: 28px;
+        margin-top: 20px;
+        border-radius: 40px;
+        display: inline-flex;
+        flex-direction: column;
+        background-color: #FFFFFF;
+        position: relative;
+    }
+
+    .iPhone-sub-child-best {
+        /* border: 2px solid; */
+        height: 240px;
+        width: 380px;
+        border-radius: 30px;
+        position: absolute;
+        padding-top: 25px;
+        padding-left: 30px;
+        font-family: "Lato", sans-serif;
+    }
+
+    .iPhone-sub-child-image-best {
+        /* border: 2px solid; */
+        height: 200px;
+        width: 160px;
+        position: absolute;
+        margin-top: 260px;
+    }
+
+    /* Get to know iPhone. */
+    .drop4 {
+        /* border: 2px solid; */
+        height: 50%;
+        width: 100%;
+        background-color: #FFFFFF;
+        position: relative;
+        padding-top: 30px;
+    }
+
+    .head4,
+    .head5,
+    .head6,
+    .head7 {
+        /* border: 2px solid; */
+        display: flex;
+        align-items: center;
+        font-family: "Lato", sans-serif;
+        margin-top: 40px;
+        margin-left: 90px;
+        height: 140px;
+        width: 88%;
+        justify-content: space-between;
+    }
+
+    .know-iPhone-Parent {
+        /* border: 2px solid; */
+        width: 100%;
+        height: 730px;
+        white-space: nowrap;
+        overflow-x: scroll;
+        scrollbar-width: none;
+        padding-left: 50px;
+        position: relative;
+
+    }
+
+    .know-iPhone-child {
+        /* border: 2px solid; */
+        width: 370px;
+        height: 680px;
+        display: inline-flex;
+        margin-top: 16px;
+        margin-left: 18px;
+        border-radius: 40px;
+        position: relative;
+        justify-content: space-around;
+    }
+
+    .know-iPhone-subchild {
+        /* border: 2px white; */
+        position: absolute;
+        width: 350px;
+        height: 300px;
+        padding-top: 30px;
+        padding-left: 20px;
+        font-family: "Lato", sans-serif;
+    }
+
+    /* iPhone essentials. */
+    .drop5 {
+        /* border: 2px solid; */
+        height: 40%;
+        width: 100%;
+        background-color: #FFFFFF;
+        position: relative;
+        margin-top: 30px;
+    }
+
+    .iPhone-essentials-parent {
+        /* border: 2px solid; */
+        width: 100%;
+        height: 600px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .iPhone-essentials-child {
+        /* border: 2px solid; */
+        width: 42%;
+        height: 550px;
+        border-radius: 40px;
+        background-color: #F5F5F7;
+        position: relative;
+    }
+
+    .iPhone-essentials-sub-child {
+        /* border: 2px solid; */
+        height: 160px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 30px;
+        font-family: "Lato", sans-serif;
+    }
+
+    /* Significant others */
+    .drop6 {
+        /* border: 2px solid; */
+        height: 40%;
+        width: 100%;
+        background-color: #FFFFFF;
+        position: relative;
+        margin-top: 30px;
+
+    }
+
+    .significant-parent {
+        /* border: 2px solid; */
+        height: 750px;
+        width: 88%;
+        border-radius: 40px;
+        margin-left: 60px;
+        background-color: #F5F5F7;
+        position: relative;
+        display: flex;
+        justify-content: space-around;
+        position: absolute;
+    }
+
+    .significant-child {
+        /* border: 2px solid; */
+        width: 780px;
+        height: 700px;
+        display: flex;
+        /* justify-content: end; */
+        align-items: center;
+        margin-top: 10px;
+        border-radius: 40px;
+    }
+
+    .significant-sub-child {
+        /* border: 2px solid; */
+        width: 720px;
+        height: 620px;
+        margin-top: 60px;
+        padding-top: 70px;
+        margin-left: 50px;
+        font-family: "Noto Sans", sans-serif;
+    }
+
+    /* iPhone in the end */
+    .drop7 {
+        /* border: 2px solid; */
+        height: 800px;
+        width: 100%;
+        background-color: #FAFAFC;
+        margin-top: 200px;
+    }
+
+    .iPhone-parent {
+        /* border: 2px solid; */
+        width: 80%;
+        height: 450px;
+        margin-left: 70px;
+        margin-top: 10px;
+        display: flex;
+        gap: 18px;
+        font-family: "Noto Sans", sans-serif;
+    }
+
+    .iPhone-child1 {
+        /* border: 2px solid; */
+        width: 300px;
+        height: 500px;
+        flex-direction: column;
+        padding-left: 20px;
+        margin-top: 20px;
+        padding-top: 10px;
+    }
+
+    .iPhone-child1 #iPhone-sub-child1 {
+        /* border: 2px solid; */
+        list-style: none;
+
+    }
+
+    .iPhone-foot1 {
+        /* border: 1px solid; */
+        font-size: 16px;
+        color: #818187;
+        line-height: 50px;
+    }
+
+    .iPhone-foot2 {
+        font-size: 28px;
+        font-weight: bolder;
+        line-height: 50px;
+        color: #333336;
+    }
+
+    .iPhone-foot3 {
+        font-size: 17px;
+        font-weight: bold;
+        line-height: 35px;
+        color: #333336;
+    }
+
+    /* Footer Section */
+    .foot1 {
+        /* border: 2px solid; */
+        width: 100%;
+        height: 90%;
+        background-color: #F5F5F7;
+        margin-top: 20px;
+    }
+
+    .footer-parent {
+        /* border: 2px solid; */
+        width: 80%;
+        height: 70%;
+        padding-top: 20px;
+        margin-left: 130px;
+        padding-left: 20px;
+        font-family: "Noto Sans", sans-serif;
+        font-size: 12px;
+        color: #333336;
+    }
+
+    .footer-parent .footer-sub-child1 {
+        list-style: none;
+        line-height: 20px;
+    }
+
+    /* Last logo section of Parent */
+    .footer-parent2 {
+        /* border: 2px solid; */
+        width: 85%;
+        height: 460px;
+        margin-left: 120px;
+        padding-left: 20px;
+    }
+
+    .table-parent {
+        /* border: 2px solid; */
+        width: 96%;
+        height: 410px;
+        /* margin-top: 20px; */
+        display: flex;
+        gap: 10px;
+    }
+
+    .table-child {
+        /* border: 1px solid; */
+        width: 200px;
+        height: 400px;
+        font-family: "Noto Sans", sans-serif;
+    }
+
+    .table-gp1 {
+        width: 160px;
+        margin-top: 30px;
+        margin-left: 20px;
+        line-height: 23px;
+    }
+
+    /* Drop down list for first section */
+    .drop1 {
+        /* border: 2px solid; */
+        display: none;
+        justify-content: flex-start;
+        background-color: #FAFAFC;
+    }
+
+    .dropdownlist1 {
+        /* border: 2px solid; */
+        width: 200px;
+        height: 320px;
+        margin-left: 20px;
+
+    }
+
+    .store-list1 {
+        /* border: 1px solid; */
+        list-style: none;
+        line-height: 30px;
+        width: 200px;
+        font-family: "Noto Sans", sans-serif;
+    }
+
+    .store-sub-list1 {
+        /* border: 1px solid; */
+        color: #000000;
+        font-size: 22px;
+        font-family: "Noto Sans", sans-serif;
+        line-height: 40px;
+    }
+
+    .store-sub-list2 {
+        /* border: 1px solid; */
+        color: #000000;
+        font-size: 14px;
+        font-family: "Noto Sans", sans-serif;
+        line-height: 40px;
+    }
+</style>
+
+<body>
+
+    <main>
+        <nav>
+            <ul class="ul1">
+                <li class="font1"><i class="fa-brands fa-apple"></i></li>
+                <li class="font2">Store
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+
+
+                <li class="font2">Mac
+                    <section class="drop1" style="height: 480px;">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1" style="height: 430px;">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Explore Mac</li>
+                                    <li class="store-sub-list1"><b>Explore all Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>MacBook Air</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>MacBook Pro</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iMac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac mini</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac Studio</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac Pro</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Displays</b></li>
+                                    <li class="store-sub-list2" style="line-height: 45px;"><b>Compare Mac</b></li>
+                                    <li class="store-sub-list2" style="line-height: 10px;"><b>Switch from PC to Mac</b>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Mac</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Shop Mac</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Mac Accessories</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">More from Mac</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Mac Support</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>AppleCare</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>macOS Tahoe</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Inteligence</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apps by Apple</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Creator Studio</b>
+                                    </li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Better with iPhone</b>
+                                    </li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iCloud+</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Mac for Business</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+
+
+                <li class="font2">iPad
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">iPhone
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">Watch
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">AirPods
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">TV & Home
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">Entertainment
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">Accessories
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font2">Support
+                    <section class="drop1">
+                        <div style="margin-left: 140px; display: flex; padding-left: 20px;">
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop</li>
+                                    <li class="store-sub-list1"><b>Shop the Latest</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Mac</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPad</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Apple Watch</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>AirPods</b></li>
+                                    <li class="store-sub-list1" style="line-height: 40px;"><b>Accessories</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Quick Links</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Find a Store</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Order Status</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Apple Trade In</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>iPhone</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Ways to Buy</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Personal Setup</b></li>
+                                </ul>
+                            </div>
+                            <div class="dropdownlist1">
+                                <ul class="store-list1">
+                                    <li style="color: #6E6E9B; font-size: 14px;">Shop Special Stores</li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Education</b></li>
+                                    <li class="store-sub-list2" style="line-height: 25px;"><b>Business</b></li>
+
+                                </ul>
+                            </div>
+                    </section>
+                </li>
+                <li class="font1"><i class="fa-solid fa-magnifying-glass"></i></li>
+                <li class="font1"><i class="fa-solid fa-bag-shopping"></i></li>
+            </ul>
+        </nav>
+        <article id="article1">
+            <p>Get up to ₹5000 instant cashback on iPhone with eligible cards. Plus up to 6 months of No Cost EMI. <a
+                    href="" style="color: #0076DF; text-decoration: none; font-size: 16px;">Shop iPhone ></a></p>
+        </article>
+
+        <article id="article2">
+            <h1 style="font-size: 80px;">iPhone</h1>
+        </article>
+
+        <header class="parentheader">
+            <div class="imageparent">
+                <ul class="ul2">
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/in/iphone/home/images/overview/chapternav/nav_iphone_17pro__d60uog2c064i_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px; margin-top: 16px;"></a>
+                        </li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone 17 Pro</h4>
+                            <h5 style="color: orangered;">New</h5>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href="">
+                                <img src="https://www.apple.com/v/iphone/home/cg/images/overview/chapternav/nav_iphone_air__bbj6j2c39efm_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px; margin-top: 16px;">
+                            </a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone Air</h4>
+                            <h5 style="color: orangered;">New</h5>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/in/iphone/home/images/overview/chapternav/nav_iphone_17__ffxyxejeezqm_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px; margin-top: 16px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone 17</h4>
+                            <h5 style="color: orangered;">New</h5>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/in/iphone/home/images/overview/chapternav/nav_iphone_16__kcscr25z9num_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone 16</h4>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/in/iphone/home/images/overview/chapternav/nav_iphone_16e__3qxl86zrk0yq_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone 16e</h4>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/v/iphone/home/cg/images/overview/chapternav/nav_compare__fka067e4fgq6_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>Compare</h4>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/v/iphone/home/cg/images/overview/chapternav/nav_accessories__e5zgfl9e0vwy_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>Accessories</h4>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li><a href=""><img
+                                    src="https://www.apple.com/v/iphone/home/cg/images/overview/chapternav/nav_shop__ehl4csfdphg2_large_2x.png"
+                                    alt="" style="width: 50px; height: 80px;"></a></li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iPhone Air</h4>
+                        </div>
+                    </div>
+                    <div class="parent-item">
+                        <li>
+                            <a href=""><img
+                                    src="https://www.apple.com/v/iphone/home/cg/images/overview/chapternav/nav_ios__efygxkc3oqs2_large_2x.png"
+                                    alt="" style="width: 60px; height: 70px;"></a>
+                        </li>
+                        <div style="display: flex; align-items: center; flex-direction: column;">
+                            <h4>iOS</h4>
+                        </div>
+
+                    </div>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Explore the line up -->
+
+        <aside class="phone-explore-parent-aside"
+            style="font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;">
+
+            <header class="head1">
+                <h1 style="font-size: 60px;">Explore the line-up.</h1>
+                <a href="" style="text-decoration: none;">
+                    <p style="font-size: 18px; color: #0078D9;">Compare all models ></p>
+                </a>
+            </header>
+            <div class="phone-explore-parent">
+                <div class="phone-explore">
+                    <a href="">
+                        <img src="https://www.apple.com/in/iphone/home/images/overview/select/iphone_17pro__0s6piftg70ym_large_2x.jpg"
+                            alt="" height="400px" width="320px" style="border-radius: 25px;">
+                    </a>
+                    <h5 style="color: orangered; font-size: 12px;">New</h5><br>
+                    <h2>iPhone 17 Pro</h2><br>
+                    <b>
+                        <p style="line-height: 25px;">Innovative design for ultimate <br>
+                            performance and battery life.</p>
+                    </b>
+
+
+                    <p style="font-size: 17px; line-height: 75px; font-weight: bold;">From ₹134900.00* </p>
+                    <p style="font-size: 17px; line-height: 1px; font-weight: bold;">or ₹21650.00/mo. for 6 mo.‡</p>
+                    <br>
+                    <div class="button-explore">
+                        <button
+                            style="width: 120px; height: 40px; border-radius: 30px; background-color: #0076DF;  text-decoration: none; border-color: #0076DF;">
+                            <a href="" style="text-decoration: none;">
+                                <h2 style="color: white;">Learn more</h2>
+                            </a></button>
+                        <p style="color: #0076DF; font-size: 17px;">Buy ></p>
+                    </div>
+                </div>
+                <div class="phone-explore">
+                    <a href="">
+                        <img src="https://www.apple.com/v/iphone/home/cg/images/overview/select/iphone_air__f0t56fef3oey_large_2x.jpg"
+                            alt="" height="400px" width="320px" style="border-radius: 25px">
+                    </a>
+                    <h5 style="color: orangered; font-size: 12px;">New</h5><br>
+                    <h2>iPhone 17 Pro</h2><br>
+                    <b>
+                        <p style="line-height: 25px;">Innovative design for ultimate <br>
+                            performance and battery life.</p>
+                    </b>
+
+
+                    <p style="font-size: 17px; line-height: 75px; font-weight: bold;">From ₹134900.00* </p>
+                    <p style="font-size: 17px; line-height: 1px; font-weight: bold;">or ₹21650.00/mo. for 6 mo.‡</p>
+                    <br>
+                    <div class="button-explore">
+                        <button
+                            style="width: 120px; height: 40px; border-radius: 30px; background-color: #0076DF;  text-decoration: none; border-color: #0076DF;">
+                            <a href="" style="text-decoration: none;">
+                                <h2 style="color: white;">Learn more</h2>
+                            </a></button>
+                        <p style="color: #0076DF; font-size: 17px;">Buy ></p>
+                    </div>
+                </div>
+                <div class="phone-explore">
+                    <a href="">
+                        <img src="https://www.apple.com/in/iphone/home/images/overview/select/iphone_17__ck7zzemcw37m_large_2x.jpg"
+                            alt="" height="400px" width="320px" style="border-radius: 25px">
+                    </a>
+                    <h5 style="color: orangered; font-size: 12px;">New</h5><br>
+                    <h2>iPhone 17 Pro</h2><br>
+                    <b>
+                        <p style="line-height: 25px;">Innovative design for ultimate <br>
+                            performance and battery life.</p>
+                    </b>
+
+
+                    <p style="font-size: 17px; line-height: 75px; font-weight: bold;">From ₹134900.00* </p>
+                    <p style="font-size: 17px; line-height: 1px; font-weight: bold;">or ₹21650.00/mo. for 6 mo.‡</p>
+                    <br>
+                    <div class="button-explore">
+                        <button
+                            style="width: 120px; height: 40px; border-radius: 30px; background-color: #0076DF;  text-decoration: none; border-color: #0076DF;">
+                            <a href="" style="text-decoration: none;">
+                                <h2 style="color: white;">Learn more</h2>
+                            </a></button>
+                        <p style="color: #0076DF; font-size: 17px;">Buy ></p>
+                    </div>
+                </div>
+                <div class="phone-explore">
+                    <a href="">
+                        <img src="https://www.apple.com/in/iphone/home/images/overview/select/iphone_16__drr03yfz644m_large_2x.jpg"
+                            alt="" height="400px" width="320px" style="border-radius: 25px;">
+                    </a>
+                    <h5 style="color: orangered; font-size: 12px;">New</h5><br>
+                    <h2>iPhone 17 Pro</h2><br>
+                    <b>
+                        <p style="line-height: 25px;">Innovative design for ultimate <br>
+                            performance and battery life.</p>
+                    </b>
+
+
+                    <p style="font-size: 17px; line-height: 75px; font-weight: bold;">From ₹134900.00* </p>
+                    <p style="font-size: 17px; line-height: 1px; font-weight: bold;">or ₹21650.00/mo. for 6 mo.‡</p>
+                    <br>
+                    <div class="button-explore">
+                        <button
+                            style="width: 120px; height: 40px; border-radius: 30px; background-color: #0076DF;  text-decoration: none; border-color: #0076DF;">
+                            <a href="" style="text-decoration: none;">
+                                <h2 style="color: white;">Learn more</h2>
+                            </a></button>
+                        <p style="color: #0076DF; font-size: 17px;">Buy ></p>
+                    </div>
+                </div>
+                <div class="phone-explore">
+                    <a href="">
+                        <img src="https://www.apple.com/in/iphone/home/images/overview/select/iphone_16e__dar81seif0cy_large_2x.jpg"
+                            alt="" height="400px" width="320px" style="border-radius: 25px;">
+                    </a>
+                    <h5 style="color: orangered; font-size: 12px;">New</h5><br>
+                    <h2>iPhone 17 Pro</h2><br>
+                    <b>
+                        <p style="line-height: 25px;">Innovative design for ultimate <br>
+                            performance and battery life.</p>
+                    </b>
+
+
+                    <p style="font-size: 17px; line-height: 75px; font-weight: bold;">From ₹134900.00* </p>
+                    <p style="font-size: 17px; line-height: 1px; font-weight: bold;">or ₹21650.00/mo. for 6 mo.‡</p>
+                    <br>
+                    <div class="button-explore">
+                        <button
+                            style="width: 120px; height: 40px; border-radius: 30px; background-color: #0076DF;  text-decoration: none; border-color: #0076DF;">
+                            <a href="" style="text-decoration: none;">
+                                <h2 style="color: white;">Learn more</h2>
+                            </a></button>
+                        <p style="color: #0076DF; font-size: 17px;">Buy ></p>
+                    </div>
+                </div>
+            </div>
+            <div style="position: relative; margin-top: 800px; margin-left: 85%;">
+                <div
+                    style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                    <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                            class="fa-solid fa-less-than  fa-sm"></i></a>
+                </div>
+            </div>
+
+
+            <div style="position: relative; margin-top: 800px; margin-left: 2%;">
+                <div
+                    style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                    <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                            class="fa-solid fa-greater-than fa-sm"></i></a>
+                </div>
+            </div>
+        </aside>
+
+
+        <!-- Take a Closer look -->
+        <section class="drop2">
+            <header class="head2">
+                <h1 style="font-size: 60px;">Take a closer look.</h1>
+            </header>
+
+            <aside>
+                <a href="https://www.apple.com/in/iphone/" target="_blank"><img src="./assets/closer-look.jpg" alt=""
+                        class="closer-aside"></a>
+                <div class="closer-look-drop2">
+                    <center>
+                        <h1>A Guided Tour of <br>iPhone 17 Pro, iPhone Air <br>and iPhone 17</h1>
+                    </center>
+                    <div>
+                        <button id="button-closer"
+                            style="width: 150px; height: 40px; border-radius: 20px; background-color: black; margin-top: 25px; margin-left: 120px;">
+                            <a href="https://www.apple.com/in/iphone/" target="_blank" style="text-decoration: none;">
+                                <h3 style="color: white;">Watch the film</h3>
+                            </a>
+                        </button>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Why Apple is the best place to buy iPhone. -->
+        <section class="drop3">
+            <header class="head3">
+                <h1 style="font-size: 58px;">Why Apple is the best <br>place to buy iPhone.</h1>
+                <a href="" style="text-decoration: none;">
+                    <p style="font-size: 18px; color: #0078D9;">Shop iPhone ></p>
+                </a>
+            </header>
+
+
+            <aside class="iPhone-parent-best">
+                <div class="iPhone-child-best">
+                    <a href="" style="text-decoration: none; color: black; position: absolute;">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Apple Trade In</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Save on a new iPhone <br> with a trade-in.
+                            </p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/1_best.jpg" alt="" height="250px" width="355px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                </div>
+                </a>
+                <a href="" style="text-decoration: none; color: black; position: relative;">
+                    <div class="iPhone-child-best">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Ways to Buy</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Monthly Payment <br> options are available
+                            </p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/2_best.jpg" alt="" height="250px" width="355px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="" style="text-decoration: none; color: black; position: relative;">
+                    <div class="iPhone-child-best">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Personal Setup</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Make the most of <br> your iPhone with an
+                                <br>online session.
+                            </p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/3_best.jpg" alt="" height="250px" width="355px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="" style="text-decoration: none; color: black; position: relative;">
+                    <div class="iPhone-child-best">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Delivery and Pickup</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Get flexible delivery and <br> easy pickup.
+                            </p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/4_best.jpg" alt="" height="254px" width="355px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="" style="text-decoration: none; color: black; position: relative;">
+                    <div class="iPhone-child-best">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Guided video shopping</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Shop live with <br> a Specialist.</p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/5_best.jpg" alt="" height="255px" width="355px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="" style="text-decoration: none; color: black; position: relative;">
+                    <div class="iPhone-child-best">
+                        <div class="iPhone-sub-child-best">
+                            <h3>Apple Store App</h3>
+                            <br>
+                            <p style="font-size: 25px; font-weight: bold;">Explore a shopping <br> experienced designed
+                                <br>around you.
+                            </p>
+                            <br>
+                            <p style="font-size: 18px;">
+                                Get up to ₹25000.00-₹64000.00 in <br>credit towards iPhone 17, iPhone Air or <br> iPhone
+                                17
+                                Pro when you trade in <br>iPhone 13 or higher.
+                            </p>
+                        </div>
+                        <div class="iPhone-sub-child-image-best">
+                            <img src="./assets/6_best.jpg" alt="" height="254px" width="356px"
+                                style="border-radius: 40px;">
+                        </div>
+                        <div
+                            style="position: absolute; width: 40px; height: 40px; border: 1px solid; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: #272729; margin-top: 460px; margin-left: 300px;">
+                            <i class="fa-solid fa-plus fa-xl" style="color: white;"></i>
+                        </div>
+                    </div>
+                </a>
+            </aside>
+            <div style="display: flex;">
+                <div style="position: relative; margin-top: 600px; margin-left: 88%;">
+                    <div
+                        style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                        <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                                class="fa-solid fa-less-than  fa-sm"></i></a>
+                    </div>
+                </div>
+
+
+                <div style="position: relative; margin-top: 600px; margin-left: 2%;">
+                    <div
+                        style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                        <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                                class="fa-solid fa-greater-than fa-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get to know iPhone. -->
+        <section class="drop4">
+            <header class="head4">
+                <h1 style="font-size: 58px;">Get to know iPhone.</h1>
+            </header>
+            <aside class="know-iPhone-Parent">
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-1.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Innovation</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Beautiful and durable, <br>by design.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-2.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Cutting-Edge Cameras</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Picture your best <br>photos and videos.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-3.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Chip and Battery Life</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Fast that lasts.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-4.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">iOS and Apple Intelligence</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">New Look. <br>Even more magic.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-5.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Environment</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Designed with the, <br>earth in mind.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know-6.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Privacy</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Your data. <br>Just where you want it.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+                <div class="know-iPhone-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <img src="./assets/know7.jpg" alt="" width="378px" height="677px" style="border-radius: 40px;">
+                    </a>
+                    <div class="know-iPhone-subchild">
+                        <h4 style="color: white; font-size: 18px;">Peace of Mind</h4>
+                        <br>
+                        <h2 style="color: white; font-size: 28px;">Helpful features. <br>Just in case.</h2>
+                    </div>
+
+                    <div
+                        style="position: absolute; width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; border-radius: 40px; background-color: white; margin-top: 620px; margin-left: 300px;">
+                        <i class="fa-solid fa-plus fa-lg" style="color: #272729;"></i>
+                    </div>
+                </div>
+            </aside>
+            <div style="display: flex;">
+                <div style="position: relative; margin-top: 5px; margin-left: 85%;">
+                    <div
+                        style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                        <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                                class="fa-solid fa-less-than  fa-sm"></i></a>
+                    </div>
+                </div>
+
+
+                <div style="position: relative; margin-top: 5px; margin-left: 2%;">
+                    <div
+                        style=" width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 40px; background-color: #E6E6E9;">
+                        <a href="" style="text-decoration: none; color: #535354; font-family: Noto Sans, sans-serif;"><i
+                                class="fa-solid fa-greater-than fa-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- iPhone essentials. -->
+        <section class="drop5">
+            <header class="head5">
+                <h1 style="font-size: 58px;">iPhone essentials.</h1>
+                <a href="" style="text-decoration: none;">
+                    <p style="font-size: 18px; color: #0078D9;">All iPhone Accessories ></p>
+                </a>
+            </header>
+            <aside class="iPhone-essentials-parent">
+                <div class="iPhone-essentials-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <div class="iPhone-essentials-sub-child">
+                            <h2 style="font-size: 32px;">iPhone accessories</h2>
+                            <p style="font-size: 18px; text-align: center; padding-top: 10px;">Protect and Personalize
+                                your iPhone with fresh <br>accessories
+                                like colourful cases, the all new <br>Crossbody Strap and more.
+                                <br><br>
+                                <span style="color: #076ACE;"> Shop iPhone accessories ></span>
+                            </p>
+                        </div>
+                        <img src="./assets/ess-1.jpg" alt="" width="500px" height="355px"
+                            style="border-radius: 40px; position: relative; margin-top: 2px; padding-top: 2px;">
+                    </a>
+                </div>
+                <div class="iPhone-essentials-child">
+                    <a href="" style="text-decoration: none; color: black; position: relative;">
+                        <div class="iPhone-essentials-sub-child">
+                            <h2 style="font-size: 32px;">Air Tag</h2>
+                            <p style="font-size: 18px; text-align: center; padding-top: 10px;">Attach one to your keys.
+                                Put another in your<br>backpack. If they're misplaced, just use the <br>Find My app.
+                                <br><br>
+                                <span style="color: #076ACE;"> Buy ></span>
+                            </p>
+                        </div>
+                        <img src="./assets/ess-2.jpg" alt="" width="500px" height="355px"
+                            style="border-radius: 40px; position: relative; margin-top: 2px; padding-top: 2px;">
+                    </a>
+                </div>
+            </aside>
+        </section>
+
+
+        <!-- Significant Others -->
+        <section class="drop6">
+            <header class="head6">
+                <h1 style="font-size: 58px;">Significant others.</h1>
+            </header>
+            <aside class="significant-parent">
+                <div class="significant-sub-child">
+
+                    <div style="display: flex; justify-content: space-between; width: 380px;">
+                        <h2 style="padding-left: 28px; font-size: 30px;">iPhone and Mac</h2>
+                        <i class="fa-duotone fa-solid fa-greater-than fa-rotate-270" style="color: #676769;"></i>
+                    </div>
+
+                    <div style="padding-top: 30px; padding-left: 26px; font-size: 16px;">
+                        <div>
+                            <p style="padding-bottom: 15px; margin-bottom: 15px; line-height: 25px;">
+                                With iPhone Mirroring, you can view <br>your iPhone screen on your Mac and <br>control
+                                it
+                                without
+                                picking up your <br> phone. Continuity features also let <br> you answer calls or
+                                messages
+                                right from <br> your Mac. You can even copy <br> images, video or text from your
+                                <br>iPhone
+                                and paste it all into a different <br> app on your Mac. And with iCloud, <br> you can
+                                access
+                                your files from <br>either device.
+                            </p>
+                        </div>
+                    </div>
+                    <hr>
+
+                    <div style="display: flex; justify-content: space-between; width: 410px;">
+                        <h2 style="padding-left: 30px; font-size: 28px; padding-top: 25px; padding-bottom: 20px;">iPhone
+                            and
+                            <br>Apple Watch
+                        </h2>
+                        <i class="fa-solid fa-less-than fa-rotate-270" style="color: #676769;"></i>
+                    </div>
+                    <hr>
+
+                    <div style="display: flex; justify-content: space-between;width: 390px;">
+                        <h2 style="padding-left: 30px; font-size: 28px; padding-top: 20px; padding-bottom: 20px;">iPhone
+                            and
+                            Air Pods</h2>
+                        <i class="fa-solid fa-less-than fa-rotate-270" style="color: #676769;"></i>
+                    </div>
+
+                </div>
+                <div class="significant-child">
+                    <img src="./assets/signify-1.jpg" alt="" height="550px" width="600px"
+                        style="border-radius: 40px; margin-left: 50px;">
+                </div>
+            </aside>
+        </section>
+
+        <!-- iPhone in the Footer -->
+        <section class="drop7">
+            <header class="head7" style="margin-top: 100px; padding-top: 50px;">
+                <h1 style="font-size: 60px;">iPhone</h1>
+            </header>
+            <aside class="iPhone-parent">
+                <div class="iPhone-child1">
+                    <ul id="iPhone-sub-child1">
+                        <li class="iPhone-foot1" style="font-weight: bold;">Explore iPhone</li>
+                        <li class="iPhone-foot2">Explore All iPhone</li>
+                        <li class="iPhone-foot2">iPhone 17 Pro</li>
+                        <li class="iPhone-foot2"> iPhone Air</li>
+                        <li class="iPhone-foot2"> iPhone 17</li>
+                        <li class="iPhone-foot2"> iPhone 16</li>
+                        <li class="iPhone-foot2"> iPhone 16e</li>
+                        <div style="margin-top: 20px; font-size: 25px;">
+                            <li class="iPhone-foot1" style="line-height: 32px; font: optional; color: black;">
+                                <b>Compare
+                                    iPhone</b><br>
+                                <b>Switch from Android</b>
+                            </li>
+                        </div>
+                    </ul>
+                </div>
+                <div class="iPhone-child1" style="width: 200px; margin-left: 20px;">
+                    <ul id="iPhone-sub-child1">
+                        <li class="iPhone-foot1" style="font-weight: bold;">Shop iPhone</li>
+                        <li class="iPhone-foot3">Shop iPhone</li>
+                        <li class="iPhone-foot3">iPhone Accessories</li>
+                        <li class="iPhone-foot3"> Apple Trade In</li>
+                        <li class="iPhone-foot3"> Ways to Buy</li>
+                        <li class="iPhone-foot3"> Personal Setup</li>
+                    </ul>
+                </div>
+                <div class="iPhone-child1">
+                    <ul id="iPhone-sub-child1" style="margin-right: 40px;">
+                        <li class="iPhone-foot1" style="font-weight: bold;">More from iPhone</li>
+                        <li class="iPhone-foot3">iPhone Support</li>
+                        <li class="iPhone-foot3">Apple Care</li>
+                        <li class="iPhone-foot3"> iOS 26</li>
+                        <li class="iPhone-foot3"> Apple Intelligence</li>
+                        <li class="iPhone-foot3"> Apps by Apple</li>
+                        <li class="iPhone-foot3"> iPhone Privacy</li>
+                        <li class="iPhone-foot3"> Better with Mac</li>
+                        <li class="iPhone-foot3">iCloud +</li>
+                        <li class="iPhone-foot3">Wallet</li>
+                        <li class="iPhone-foot3">Siri</li>
+                    </ul>
+                </div>
+            </aside>
+        </section>
+
+        <!-- footer section of the page -->
+        <Footer class="foot1">
+            <aside class="footer-parent">
+                <ul class="footer-child1">
+                    <li class="footer-sub-child1">*Listed pricing is Maximum Retail Price (inclusive of all taxes).</li>
+                    <li class="footer-sub-child1" style="line-height: 40px;">‡Includes instant cashback and No Cost EMI.
+                    </li>
+                    <li class="footer-sub-child1">
+                        <p>
+                            No Cost EMI is available with the purchase of an eligible product made using qualifying
+                            cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to
+                            the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card
+                            issuer's terms and conditions. Minimum order spend applies as per your card issuer’s
+                            threshold. No Cost EMI is not available to business customers and cannot be combined with
+                            Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is
+                            subject to terms and conditions between you and your card issuer. Offer may be revised or
+                            withdrawn at any time without any prior notice. Terms apply.
+                        </p>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px;">
+                        <p>
+                            Instant cashback is available with the purchase of an eligible product with qualifying
+                            American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001
+                            applies. Click here to see instant cashback amounts and eligible devices. Instant cashback
+                            is available for up to two orders per rolling 90-day period with an eligible card. Card
+                            eligibility is subject to terms and conditions between you and your card issuer. Total
+                            transaction value is calculated after any trade-in credit or eligible discount is applied.
+                            Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being
+                            recalculated, and any refund may be adjusted to account for instant cashback clawback; this
+                            may result in no refund being made to you. Offer may be revised or withdrawn at any time
+                            without any prior notice. Additional terms apply. Instant cashback is not available to
+                            business customers and cannot be combined with Apple Store for Education or Corporate
+                            Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant
+                            cashback.
+                        </p>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px;">
+                        <p>
+                            ◊No Cost EMI is available with the purchase of an eligible product made using qualifying
+                            cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to
+                            the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card
+                            issuer's terms and conditions. Minimum order spend applies as per your card issuer’s
+                            threshold. No Cost EMI is not available to business customers and cannot be combined with
+                            Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is
+                            subject to terms and conditions between you and your card issuer. Offer may be revised or
+                            withdrawn at any time without any prior notice. Terms apply.
+                        </p>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px;">
+                        <p>
+                            **Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail
+                            Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will
+                            vary based on the condition, year and configuration of your eligible trade‑in device. Not
+                            all devices are eligible for credit. You must be at least the age of majority to be eligible
+                            to trade in for credit. Trade-in value may be applied towards a qualifying new device
+                            purchase. Actual value awarded is based on receipt of a qualifying device matching the
+                            description provided when estimate was made. Sales tax may be assessed on full value of a
+                            new device purchase. In-store trade-in requires presentation of a valid photo ID (local law
+                            may require saving this information). Some stores may have additional requirements. Apple or
+                            its trade-in partners reserve the right to refuse, cancel or limit the quantity of any
+                            trade-in transaction for any reason. More details are available from Apple’s trade‑in
+                            partner for trade-in and recycling of eligible devices. Restrictions and limitations may
+                            apply.
+                        </p>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px;">
+                        <ol>
+                            <li>
+                                <p>Compared with previous-generation iPhone.</p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>iPhone 17, iPhone Air and iPhone 17 Pro are splash, water and dust resistant, and
+                                    were tested under controlled laboratory conditions with a rating of IP68 under IEC
+                                    standard 60529 (maximum depth of 6 metres up to 30 minutes). Splash, water and dust
+                                    resistance are not permanent conditions. Resistance might decrease as a result of
+                                    normal wear. Do not attempt to charge a wet iPhone; refer to the user guide for
+                                    cleaning and drying instructions. Liquid damage is not covered under warranty.</p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Apple Intelligence is available in beta. Some features may not be available in all
+                                    regions or languages. For feature and language availability and system requirements,
+                                    see support.apple.com/121115.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Live Translation in Messages is available in Chinese (Simplified), Chinese
+                                    (Traditional), Dutch, English (UK, US), French (France), German, Italian, Japanese,
+                                    Korean, Portuguese (Brazil), Spanish (Spain), Turkish and Vietnamese when Apple
+                                    Intelligence is enabled on a compatible iPhone, iPad or Mac, as well as on Apple
+                                    Watch Series 9 and later, Apple Watch Ultra 2 and later, and Apple Watch SE 3 when
+                                    paired with an Apple Intelligence–enabled iPhone.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Visual intelligence is available on any Apple Intelligence–enabled iPhone. Some
+                                    capabilities may not be available in all languages and regions. For more details,
+                                    see support.apple.com/121115#visual-intelligence.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Clean Up is available in beta. For compatible devices and system requirements, see
+                                    support.apple.com/en-in/121429.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Action mode is available on iPhone 14 models and later, excluding iPhone SE and
+                                    iPhone 16e. Audio Mix is available on iPhone 16 models and later. Camera Control is
+                                    available on iPhone 16 models and later, excluding iPhone 16e. Center Stage front
+                                    camera is available on the latest‑generation models.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    On a mass balance allocation.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    iPhone 14 and later can detect a severe car crash and call for help. Requires a
+                                    cellular connection or Wi-Fi calling.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Testing conducted by Apple in July 2025 using pre-production iPhone 17, iPhone Air,
+                                    iPhone 17 Pro and iPhone 17 Pro Max units and software, subscribed to LTE and 5G
+                                    carrier networks. Additional iPhone Air testing conducted while paired with
+                                    pre-production iPhone Air MagSafe Battery units and software. Video playback
+                                    consisted of a repeated 2‑hour 23‑minute HDR movie purchased from the iTunes Store.
+                                    Video playback (streamed) consisted of a repeated 3‑hour 1‑minute HDR movie
+                                    purchased from the iTunes Store. All settings were default except: Bluetooth was
+                                    paired with headphones; Wi‑Fi was associated with a network; the Wi‑Fi feature Ask
+                                    to Join Networks, Auto‑Brightness and True Tone were turned off.
+                                </p>
+                            </li style="padding-top: 10px;">
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Data plan is required. 5G is available in selected markets and through selected
+                                    carriers. Speeds vary based on site conditions and carrier. For details on 5G
+                                    support, contact your carrier and see apple.com/in/iphone/cellular.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Accessories are sold separately.
+                                </p>
+                            </li>
+                            <li style="padding-top: 10px;">
+                                <p>
+                                    Requires an iPhone and Apple Watch with second-generation Ultra Wideband chip. Ultra
+                                    Wideband availability varies by region.
+                                </p>
+                            </li>
+                        </ol>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px; margin-right: 20px;">
+                        <p>
+                            Features are subject to change. Some features, applications and services may not be
+                            available in all regions or all languages and may require specific hardware and software.
+                            For more information, see Feature Availability.
+                        </p>
+                    </li>
+                    <li class="footer-sub-child1" style="padding-top: 10px;">
+                        <p>
+                            Arknights: Endfield coming to iOS, release date subject to change, see developer website for
+                            current release information.
+                        </p>
+                    </li>
+                </ul>
+                <hr style="margin-top: 30px;">
+            </aside>
+
+
+            <!-- Footer section2  -->
+            <aside class="footer-parent2">
+                <div style="display: flex;  color: #333336; margin-left: 40px;">
+                    <a href=""><img src="./assets/apple.png" alt="" width="16px"></a>
+                    <h4 style="margin-left: 15px;">></h4>
+                    <h4 style="margin-left: 15px;">iPhone</h4>
+                </div>
+
+                <section class="table-parent">
+                    <div class="table-child">
+                        <table class="table-gp1">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                Shop and Learn
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Store</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Mac</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">iPad</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">iPhone</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Watch</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">AirPods</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">TV & Home</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">AirTag</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Accessories</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Gift Cards</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1">
+                            <tr>
+                                <td style="font-size: 14px; font-weight: bold;">Apple Wallet</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Wallet</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-child">
+                        <table class="table-gp1" style="width: 180px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                Account
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Manage Your Apple Account</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Store Account</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">iCloud.com</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1" style="margin-top: 15px; width: 150;">
+                            <tr>
+                                <td style="font-size: 14px; font-weight: bold;">Entertainment</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple One</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple TV</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Music</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Arcade</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Fitness+</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Podcasts</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Books</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Store</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-child">
+                        <table class="table-gp1" style="width: 150px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                Apple Store
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Find a Store
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Genius Bar</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Group Reservations</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Camp</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Trae In</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Ways to Buy</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Recycling Programme</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Order Status</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Shopping Help</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-child">
+
+                        <table class="table-gp1" style="width: 150px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                For Business
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple and Business
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Shop for Business</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1" style="width: 150px; margin-top: 10px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                For Education
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple and Education</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Shop for Education</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Shop for University</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1" style="width: 150px; margin-top: 10px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                For Healthcare
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple and Healthcare</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1" style="width: 150px; margin-top: 10px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                For Government
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple and Government</td>
+                            </tr>
+                        </table>
+
+                    </div>
+                    <div class="table-child">
+                        <table class="table-gp1" style="width: 180px; margin-top: 28px; margin-left: 10px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                Apple Values
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Accessibility</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Education</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Environment</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Privacy</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Supply Chain Innovation</td>
+                            </tr>
+                        </table>
+                        <table class="table-gp1" style="width: 180px; margin-top: 20px; margin-left: 10px;">
+                            <td style="font-size: 14px; font-weight: bold;">
+                                About Apple
+                            </td>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Newsroom</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Apple Leadership</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Carrer Opprtunitites</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Investors</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Ethics and Compliance</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Events</td>
+                            </tr>
+                            <tr>
+                                <td style="font-size: 13px; color: #444445;">Contact Apple</td>
+                            </tr>
+                        </table>
+                    </div>
+                </section>
+            </aside>
+            <div style="padding-left: 160px;  font-family: Noto Sans, sans-serif; font-size: 14px;">
+                <p style="color: #444445;">More ways to shop: <a href="" style="color: #0078D9;">Find an Apple Store</a>
+                    or <a href="" style="color: #0078D9;">other retailer</a> near you. Or call <a href=""
+                        style="color: #0078D9;">000800 040 1966</a>.
+                </p>
+            </div>
+            <div style="margin-left: 160px; margin-right: 120px; padding-top: 20px;">
+                <hr>
+            </div>
+            <div style="padding-left: 80px;  font-family: Noto Sans, sans-serif; font-size: 13px; padding-top: 15px;
+            display: flex; justify-content: space-around; padding-right: 30px;">
+                <p style="color: #444445;">
+                    Copyright © 2026 Apple Inc. All rights reserved.
+                </p>
+                <a href="" style="text-decoration: none;">
+                    <p style="color: #444445; line-break: 2;">
+                        Privacy Policy | Terms of Use | Sales Policy | Legal | Site Map
+                    </p>
+                </a>
+                <p style="color: #444445;">
+                    India
+                </p>
+            </div>
+        </Footer>
+    </main>
+</body>
+
+</html>
